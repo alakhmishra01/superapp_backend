@@ -1,0 +1,17 @@
+com\hyperlocal\core\controller\OrderItemController.class
+com\hyperlocal\core\HyperlocalCoreApplication.class
+com\hyperlocal\core\entity\OrderItem.class
+com\hyperlocal\core\repository\OrderItemRepository.class
+com\hyperlocal\core\repository\VendorRepository.class
+com\hyperlocal\core\entity\Order.class
+com\hyperlocal\core\repository\UserRepository.class
+com\hyperlocal\core\controller\OrderController.class
+com\hyperlocal\core\service\OrderItemService.class
+com\hyperlocal\core\service\OrderService.class
+com\hyperlocal\core\service\VendorService.class
+com\hyperlocal\core\controller\UserController.class
+com\hyperlocal\core\entity\User.class
+com\hyperlocal\core\repository\OrderRepository.class
+com\hyperlocal\core\controller\VendorController.class
+com\hyperlocal\core\service\UserService.class
+com\hyperlocal\core\entity\Vendor.class
